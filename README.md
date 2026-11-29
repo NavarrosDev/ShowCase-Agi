@@ -46,9 +46,9 @@ O projeto segue **MVVM** com separação em camadas inspirada em **Clean Archite
 
 ```mermaid
 flowchart LR
-    UI["ui: Compose + ViewModel"] --> DOMAIN["domain: modelos, contrato do repositório, use cases"]
-    DATA["data: Retrofit, DTOs, mapper, repositório"] --> DOMAIN
-    DI["di: módulos Hilt"] -.-> DATA
+    UI["ui<br/>Compose + ViewModel"] --> DOMAIN["domain<br/>modelos, contrato do repositório, use cases"]
+    DATA["data<br/>Retrofit, DTOs, mapper, repositório"] --> DOMAIN
+    DI["di<br/>módulos Hilt"] -.-> DATA
 ```
 
 A camada `domain` não depende de nenhuma outra, nem do Android. `ui` e `data` dependem dela. A interface `TvShowRepository` fica no domínio e a implementação em `data`, ligadas pelo Hilt (inversão de dependência).

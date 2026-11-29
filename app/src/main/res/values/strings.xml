@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">ShowCase</string>
+
+    <string name="show_list_title">Programas de TV</string>
+    <string name="show_list_empty">Nenhum programa encontrado.</string>
+    <string name="show_list_item_click_label">ver detalhes</string>
+
+    <string name="action_retry">Tentar novamente</string>
+    <string name="loading">Carregando</string>
+
+    <string name="error_no_connection">Sem conexão com a internet. Verifique sua rede e tente novamente.</string>
+    <string name="error_not_found">Programa não encontrado.</string>
+    <string name="error_server">O serviço está indisponível no momento. Tente novamente mais tarde.</string>
+    <string name="error_unknown">Algo deu errado. Tente novamente.</string>
 </resources>

@@ -5,6 +5,7 @@
     <string name="show_list_empty">Nenhum programa encontrado.</string>
     <string name="show_list_item_click_label">ver detalhes</string>
 
+    <string name="action_back">Voltar</string>
     <string name="action_retry">Tentar novamente</string>
     <string name="loading">Carregando</string>
 

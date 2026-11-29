@@ -18,6 +18,7 @@ fun ShowPoster(
     title: String,
     modifier: Modifier = Modifier,
     shape: Shape = MaterialTheme.shapes.small,
+    contentDescription: String? = null,
 ) {
     val posterModifier = modifier.clip(shape)
 
@@ -28,7 +29,7 @@ fun ShowPoster(
 
     SubcomposeAsyncImage(
         model = imageUrl,
-        contentDescription = null,
+        contentDescription = contentDescription,
         contentScale = ContentScale.Crop,
         modifier = posterModifier,
         loading = { PosterPlaceholder(title = title) },

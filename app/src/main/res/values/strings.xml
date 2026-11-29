@@ -5,6 +5,13 @@
     <string name="show_list_empty">Nenhum programa encontrado.</string>
     <string name="show_list_item_click_label">ver detalhes</string>
 
+    <string name="show_detail_summary_title">Sinopse</string>
+    <string name="show_detail_no_summary">Sinopse não disponível.</string>
+    <string name="show_detail_page_title">Página no TVmaze</string>
+    <string name="show_detail_more_info">Mais informações</string>
+    <string name="show_detail_poster_description">Pôster de %1$s</string>
+    <string name="error_no_browser">Nenhum navegador encontrado para abrir o link.</string>
+
     <string name="action_back">Voltar</string>
     <string name="action_retry">Tentar novamente</string>
     <string name="loading">Carregando</string>
